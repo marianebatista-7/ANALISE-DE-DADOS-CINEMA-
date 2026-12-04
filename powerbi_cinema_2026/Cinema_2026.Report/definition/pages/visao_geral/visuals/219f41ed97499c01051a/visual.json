@@ -1,0 +1,118 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.11.0/schema.json",
+  "name": "219f41ed97499c01051a",
+  "position": {
+    "x": 16,
+    "y": 444,
+    "z": 1000,
+    "width": 520,
+    "height": 260,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Base_Filmes_2026"
+                    }
+                  },
+                  "Property": "Distribuidora"
+                }
+              },
+              "queryRef": "Base_Filmes_2026.Distribuidora",
+              "nativeQueryRef": "Distribuidora",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Base_Filmes_2026"
+                    }
+                  },
+                  "Property": "Bilheteria_Mundial"
+                }
+              },
+              "queryRef": "Base_Filmes_2026.Bilheteria_Mundial",
+              "nativeQueryRef": "Bilheteria_Mundial",
+              "active": true,
+              "displayName": "Bilheteria Mundial"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Base_Filmes_2026"
+                  }
+                },
+                "Property": "Bilheteria_Mundial"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Bilheteria Mundial por Distribuidora'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "''"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

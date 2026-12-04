@@ -1,0 +1,210 @@
+cultureInfo pt-BR
+
+	linguisticMetadata =
+			{
+			  "Version": "2.0.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "base_filmes_2026.bilheteria_mundial": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Base_Filmes_2026",
+			          "ConceptualProperty": "Bilheteria_Mundial"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Bilheteria Mundial": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "base_filmes_2026.rank": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Base_Filmes_2026",
+			          "ConceptualProperty": "Rank"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Rank": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "base_filmes_2026.titulo_pt": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Base_Filmes_2026",
+			          "ConceptualProperty": "Titulo_PT"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Filme": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "base_filmes_2026.genero_principal": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Base_Filmes_2026",
+			          "ConceptualProperty": "Genero_Principal"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Gênero": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Gênero Principal": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "base_filmes_2026.faixa_bilheteria": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Base_Filmes_2026",
+			          "ConceptualProperty": "Faixa_Bilheteria"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Faixa": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "base_filmes_2026.trimestre": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Base_Filmes_2026",
+			          "ConceptualProperty": "Trimestre"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Trim.": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "base_filmes_2026.share_internacional_pct": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Base_Filmes_2026",
+			          "ConceptualProperty": "Share_Internacional_Pct"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "% Intl.": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "base_filmes_2026.bilheteria_eua": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Base_Filmes_2026",
+			          "ConceptualProperty": "Bilheteria_EUA"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Bilheteria EUA": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "base_filmes_2026.bilheteria_internacional": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Base_Filmes_2026",
+			          "ConceptualProperty": "Bilheteria_Internacional"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Bilheteria Internacional": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    }
+			  }
+			}
+		contentType: json
+

@@ -1,0 +1,102 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.11.0/schema.json",
+  "name": "7007bda234a20c7aceb7",
+  "position": {
+    "x": 711.97568389057756,
+    "y": 218.84498480243161,
+    "z": 6000,
+    "height": 211.06382978723406,
+    "width": 552.46200607902733,
+    "tabOrder": 6000
+  },
+  "visual": {
+    "visualType": "donutChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Base_Filmes_2026"
+                    }
+                  },
+                  "Property": "Genero_Principal"
+                }
+              },
+              "queryRef": "Base_Filmes_2026.Genero_Principal",
+              "nativeQueryRef": "Genero_Principal",
+              "active": true,
+              "displayName": "Gênero Principal"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Base_Filmes_2026"
+                    }
+                  },
+                  "Property": "Bilheteria_Mundial"
+                }
+              },
+              "queryRef": "Base_Filmes_2026.Bilheteria_Mundial",
+              "nativeQueryRef": "Bilheteria_Mundial",
+              "active": true,
+              "displayName": "Bilheteria Mundial"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Receita por Gênero Principal'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "''"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

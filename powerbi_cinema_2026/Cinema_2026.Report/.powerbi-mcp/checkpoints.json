@@ -1,0 +1,152 @@
+[
+  {
+    "id": "checkpoint-2026-12-04T18-07-18-183Z-c64fa20e",
+    "createdAt": "2026-12-04T18:07:18.199Z",
+    "operation": "bind_visual_fields",
+    "description": "Auto-checkpoint before bind_visual_fields"
+  },
+  {
+    "id": "checkpoint-2026-12-04T18-07-18-147Z-d050b604",
+    "createdAt": "2026-12-04T18:07:18.162Z",
+    "operation": "bind_visual_fields",
+    "description": "Auto-checkpoint before bind_visual_fields"
+  },
+  {
+    "id": "checkpoint-2026-12-04T18-07-18-109Z-841148f6",
+    "createdAt": "2026-12-04T18:07:18.124Z",
+    "operation": "bind_visual_fields",
+    "description": "Auto-checkpoint before bind_visual_fields"
+  },
+  {
+    "id": "checkpoint-2026-12-04T18-07-18-058Z-2419ca66",
+    "createdAt": "2026-12-04T18:07:18.087Z",
+    "operation": "bind_visual_fields",
+    "description": "Auto-checkpoint before bind_visual_fields"
+  },
+  {
+    "id": "checkpoint-2026-12-04T18-07-18-017Z-4241b42f",
+    "createdAt": "2026-12-04T18:07:18.032Z",
+    "operation": "bind_visual_fields",
+    "description": "Auto-checkpoint before bind_visual_fields"
+  },
+  {
+    "id": "checkpoint-2026-12-04T18-07-17-972Z-81cd49d3",
+    "createdAt": "2026-12-04T18:07:17.990Z",
+    "operation": "bind_visual_fields",
+    "description": "Auto-checkpoint before bind_visual_fields"
+  },
+  {
+    "id": "checkpoint-2026-12-04T18-07-17-935Z-50a4af6d",
+    "createdAt": "2026-12-04T18:07:17.951Z",
+    "operation": "bind_visual_fields",
+    "description": "Auto-checkpoint before bind_visual_fields"
+  },
+  {
+    "id": "checkpoint-2026-12-04T18-07-17-900Z-9bd92e11",
+    "createdAt": "2026-12-04T18:07:17.914Z",
+    "operation": "bind_visual_fields",
+    "description": "Auto-checkpoint before bind_visual_fields"
+  },
+  {
+    "id": "checkpoint-2026-12-04T18-07-17-852Z-cdfd39ef",
+    "createdAt": "2026-12-04T18:07:17.871Z",
+    "operation": "bind_visual_fields",
+    "description": "Auto-checkpoint before bind_visual_fields"
+  },
+  {
+    "id": "checkpoint-2026-12-04T18-07-17-816Z-37300e76",
+    "createdAt": "2026-12-04T18:07:17.834Z",
+    "operation": "bind_visual_fields",
+    "description": "Auto-checkpoint before bind_visual_fields"
+  },
+  {
+    "id": "checkpoint-2026-12-04T18-07-17-769Z-640d9b93",
+    "createdAt": "2026-12-04T18:07:17.791Z",
+    "operation": "bind_visual_fields",
+    "description": "Auto-checkpoint before bind_visual_fields"
+  },
+  {
+    "id": "checkpoint-2026-12-04T18-07-06-508Z-459f16ae",
+    "createdAt": "2026-12-04T18:07:06.528Z",
+    "operation": "create_visual",
+    "description": "Auto-checkpoint before create_visual"
+  },
+  {
+    "id": "checkpoint-2026-12-04T18-06-58-204Z-8b3117be",
+    "createdAt": "2026-12-04T18:06:58.221Z",
+    "operation": "create_visual",
+    "description": "Auto-checkpoint before create_visual"
+  },
+  {
+    "id": "checkpoint-2026-12-04T18-06-58-158Z-1df4b4ca",
+    "createdAt": "2026-12-04T18:06:58.173Z",
+    "operation": "create_visual",
+    "description": "Auto-checkpoint before create_visual"
+  },
+  {
+    "id": "checkpoint-2026-12-04T18-06-58-126Z-ffeaf698",
+    "createdAt": "2026-12-04T18:06:58.140Z",
+    "operation": "create_visual",
+    "description": "Auto-checkpoint before create_visual"
+  },
+  {
+    "id": "checkpoint-2026-12-04T18-06-58-067Z-2541a4d2",
+    "createdAt": "2026-12-04T18:06:58.100Z",
+    "operation": "create_visual",
+    "description": "Auto-checkpoint before create_visual"
+  },
+  {
+    "id": "checkpoint-2026-12-04T18-06-50-242Z-0828a1aa",
+    "createdAt": "2026-12-04T18:06:50.256Z",
+    "operation": "create_visual",
+    "description": "Auto-checkpoint before create_visual"
+  },
+  {
+    "id": "checkpoint-2026-12-04T18-06-50-206Z-f2b0c66d",
+    "createdAt": "2026-12-04T18:06:50.220Z",
+    "operation": "create_visual",
+    "description": "Auto-checkpoint before create_visual"
+  },
+  {
+    "id": "checkpoint-2026-12-04T18-06-50-078Z-eb6c00ec",
+    "createdAt": "2026-12-04T18:06:50.181Z",
+    "operation": "create_visual",
+    "description": "Auto-checkpoint before create_visual"
+  },
+  {
+    "id": "checkpoint-2026-12-04T18-06-50-050Z-9d6a0d33",
+    "createdAt": "2026-12-04T18:06:50.059Z",
+    "operation": "create_visual",
+    "description": "Auto-checkpoint before create_visual"
+  },
+  {
+    "id": "checkpoint-2026-12-04T18-06-50-021Z-8d13de06",
+    "createdAt": "2026-12-04T18:06:50.030Z",
+    "operation": "create_visual",
+    "description": "Auto-checkpoint before create_visual"
+  },
+  {
+    "id": "checkpoint-2026-12-04T18-06-49-994Z-1feaece3",
+    "createdAt": "2026-12-04T18:06:50.003Z",
+    "operation": "create_visual",
+    "description": "Auto-checkpoint before create_visual"
+  },
+  {
+    "id": "checkpoint-2026-12-04T18-06-49-963Z-572d439a",
+    "createdAt": "2026-12-04T18:06:49.974Z",
+    "operation": "create_visual",
+    "description": "Auto-checkpoint before create_visual"
+  },
+  {
+    "id": "checkpoint-2026-12-04T18-06-49-922Z-b019d4c7",
+    "createdAt": "2026-12-04T18:06:49.933Z",
+    "operation": "create_textbox",
+    "description": "Auto-checkpoint before create_textbox"
+  },
+  {
+    "id": "checkpoint-2026-12-04T18-06-42-908Z-237a62a6",
+    "createdAt": "2026-12-04T18:06:42.923Z",
+    "operation": "create_page",
+    "description": "Auto-checkpoint before create_page"
+  }
+]

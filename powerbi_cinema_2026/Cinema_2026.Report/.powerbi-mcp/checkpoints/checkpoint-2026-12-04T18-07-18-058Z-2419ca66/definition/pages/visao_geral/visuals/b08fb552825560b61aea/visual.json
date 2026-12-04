@@ -1,0 +1,47 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.11.0/schema.json",
+  "name": "b08fb552825560b61aea",
+  "position": {
+    "x": 16,
+    "y": 12,
+    "z": 1000,
+    "width": 520,
+    "height": 52,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "drillFilterOtherVisuals": false,
+    "visualContainerObjects": {
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "''"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "paragraphs": [
+      {
+        "textRuns": [
+          {
+            "value": "Box Office Analytics • Cinema 2026"
+          }
+        ]
+      }
+    ]
+  }
+}

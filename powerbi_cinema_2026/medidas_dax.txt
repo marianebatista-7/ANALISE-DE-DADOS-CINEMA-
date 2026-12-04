@@ -1,0 +1,65 @@
+// ============================================================================
+// Arquivo de Medidas DAX — Dashboard Cinema 2026
+// Tabela de referência: Base_Filmes_2026
+// ============================================================================
+
+// 1. RECEITA E TICKET MÉDIO (Formatar como Moeda: $ #,##0)
+// ----------------------------------------------------------------------------
+
+Bilheteria Mundial =
+SUM('Base_Filmes_2026'[Bilheteria Mundial (USD)])
+
+Bilheteria EUA =
+SUM('Base_Filmes_2026'[Bilheteria EUA (USD)])
+
+Bilheteria Internacional =
+SUM('Base_Filmes_2026'[Bilheteria Internacional (USD)])
+
+Ticket Médio =
+AVERAGE('Base_Filmes_2026'[Bilheteria Mundial (USD)])
+
+
+// 2. PARTICIPAÇÃO DE MERCADO (Formatar como Porcentagem: 0,0%)
+// ----------------------------------------------------------------------------
+
+Share Internacional % =
+DIVIDE([Bilheteria Internacional], [Bilheteria Mundial], 0)
+
+Share EUA % =
+DIVIDE([Bilheteria EUA], [Bilheteria Mundial], 0)
+
+
+// 3. INDICADORES EXECUTIVOS E COMPARATIVOS
+// ----------------------------------------------------------------------------
+
+// Formatar como Número Inteiro (#,##0)
+Qtd Filmes Clube 1B =
+CALCULATE(
+    COUNTROWS('Base_Filmes_2026'),
+    'Base_Filmes_2026'[Faixa_Bilheteria] = "Clube US$ 1 Bi+"
+)
+
+// Texto — retorna o título do filme com maior bilheteria no contexto filtrado
+Filme Líder =
+VAR MaiorBilheteria = MAX('Base_Filmes_2026'[Bilheteria Mundial (USD)])
+RETURN
+CALCULATE(
+    SELECTEDVALUE('Base_Filmes_2026'[Título (PT)], "Múltiplos"),
+    FILTER(
+        'Base_Filmes_2026',
+        'Base_Filmes_2026'[Bilheteria Mundial (USD)] = MaiorBilheteria
+    )
+)
+
+// Formatar como Porcentagem com sinal (+0,0%;-0,0%;0,0%)
+// Compara a bilheteria do contexto atual contra a média geral de todos os filmes
+Variação vs Média (%) =
+VAR MediaGeral =
+    CALCULATE(
+        AVERAGE('Base_Filmes_2026'[Bilheteria Mundial (USD)]),
+        ALL('Base_Filmes_2026')
+    )
+VAR ValorAtual = [Ticket Médio]
+RETURN
+DIVIDE(ValorAtual - MediaGeral, MediaGeral, 0)
+

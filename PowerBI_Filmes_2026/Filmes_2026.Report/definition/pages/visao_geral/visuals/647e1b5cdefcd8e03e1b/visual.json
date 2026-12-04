@@ -1,0 +1,178 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.11.0/schema.json",
+  "name": "647e1b5cdefcd8e03e1b",
+  "position": {
+    "x": 280,
+    "y": 186,
+    "z": 1000,
+    "height": 250,
+    "width": 980,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Base_Filmes_2026"
+                    }
+                  },
+                  "Property": "Titulo_PT"
+                }
+              },
+              "queryRef": "Base_Filmes_2026.Titulo_PT",
+              "nativeQueryRef": "Titulo_PT",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Base_Filmes_2026"
+                    }
+                  },
+                  "Property": "Bilheteria_EUA_USD"
+                }
+              },
+              "queryRef": "Base_Filmes_2026.Bilheteria_EUA_USD",
+              "nativeQueryRef": "Bilheteria_EUA_USD",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Base_Filmes_2026"
+                    }
+                  },
+                  "Property": "Bilheteria_Internacional_USD"
+                }
+              },
+              "queryRef": "Base_Filmes_2026.Bilheteria_Internacional_USD",
+              "nativeQueryRef": "Bilheteria_Internacional_USD",
+              "active": false
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Base_Filmes_2026"
+                  }
+                },
+                "Property": "Bilheteria_Internacional_USD"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Bilheteria EUA vs. Internacional por Filme'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "''"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "111c2c47de302a7a5f88",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Base_Filmes_2026"
+              }
+            },
+            "Property": "Titulo_PT"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "dc9338be5e442df16a8a",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Base_Filmes_2026"
+              }
+            },
+            "Property": "Bilheteria_EUA_USD"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "911457e78fab8e5f13cc",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Base_Filmes_2026"
+              }
+            },
+            "Property": "Bilheteria_Internacional_USD"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

@@ -1,0 +1,230 @@
+[
+  {
+    "id": "checkpoint-2026-12-04T17-08-44-468Z-f0621610",
+    "createdAt": "2026-12-04T17:08:44.483Z",
+    "operation": "set_visual_formatting",
+    "description": "Auto-checkpoint before set_visual_formatting"
+  },
+  {
+    "id": "checkpoint-2026-12-04T17-08-44-430Z-cb8eab0b",
+    "createdAt": "2026-12-04T17:08:44.445Z",
+    "operation": "set_visual_formatting",
+    "description": "Auto-checkpoint before set_visual_formatting"
+  },
+  {
+    "id": "checkpoint-2026-12-04T17-08-44-381Z-6a7d27da",
+    "createdAt": "2026-12-04T17:08:44.404Z",
+    "operation": "set_visual_formatting",
+    "description": "Auto-checkpoint before set_visual_formatting"
+  },
+  {
+    "id": "checkpoint-2026-12-04T17-08-39-481Z-aa3fb4f6",
+    "createdAt": "2026-12-04T17:08:39.495Z",
+    "operation": "set_visual_formatting",
+    "description": "Auto-checkpoint before set_visual_formatting"
+  },
+  {
+    "id": "checkpoint-2026-12-04T17-08-39-440Z-db86d417",
+    "createdAt": "2026-12-04T17:08:39.458Z",
+    "operation": "set_visual_formatting",
+    "description": "Auto-checkpoint before set_visual_formatting"
+  },
+  {
+    "id": "checkpoint-2026-12-04T17-08-39-327Z-73ce3908",
+    "createdAt": "2026-12-04T17:08:39.418Z",
+    "operation": "set_visual_formatting",
+    "description": "Auto-checkpoint before set_visual_formatting"
+  },
+  {
+    "id": "checkpoint-2026-12-04T17-08-24-156Z-bd069428",
+    "createdAt": "2026-12-04T17:08:24.172Z",
+    "operation": "bind_visual_fields",
+    "description": "Auto-checkpoint before bind_visual_fields"
+  },
+  {
+    "id": "checkpoint-2026-12-04T17-08-24-114Z-a586dd8d",
+    "createdAt": "2026-12-04T17:08:24.129Z",
+    "operation": "bind_visual_fields",
+    "description": "Auto-checkpoint before bind_visual_fields"
+  },
+  {
+    "id": "checkpoint-2026-12-04T17-08-24-078Z-f20073aa",
+    "createdAt": "2026-12-04T17:08:24.093Z",
+    "operation": "bind_visual_fields",
+    "description": "Auto-checkpoint before bind_visual_fields"
+  },
+  {
+    "id": "checkpoint-2026-12-04T17-08-24-031Z-8a79097c",
+    "createdAt": "2026-12-04T17:08:24.047Z",
+    "operation": "bind_visual_fields",
+    "description": "Auto-checkpoint before bind_visual_fields"
+  },
+  {
+    "id": "checkpoint-2026-12-04T17-08-23-984Z-e78bbc26",
+    "createdAt": "2026-12-04T17:08:24.007Z",
+    "operation": "bind_visual_fields",
+    "description": "Auto-checkpoint before bind_visual_fields"
+  },
+  {
+    "id": "checkpoint-2026-12-04T17-08-16-145Z-06d6279d",
+    "createdAt": "2026-12-04T17:08:16.168Z",
+    "operation": "bind_visual_fields",
+    "description": "Auto-checkpoint before bind_visual_fields"
+  },
+  {
+    "id": "checkpoint-2026-12-04T17-08-16-116Z-d97ecae7",
+    "createdAt": "2026-12-04T17:08:16.127Z",
+    "operation": "bind_visual_fields",
+    "description": "Auto-checkpoint before bind_visual_fields"
+  },
+  {
+    "id": "checkpoint-2026-12-04T17-08-16-086Z-ce838f48",
+    "createdAt": "2026-12-04T17:08:16.097Z",
+    "operation": "bind_visual_fields",
+    "description": "Auto-checkpoint before bind_visual_fields"
+  },
+  {
+    "id": "checkpoint-2026-12-04T17-08-16-055Z-360b3a02",
+    "createdAt": "2026-12-04T17:08:16.067Z",
+    "operation": "bind_visual_fields",
+    "description": "Auto-checkpoint before bind_visual_fields"
+  },
+  {
+    "id": "checkpoint-2026-12-04T17-08-16-021Z-49ec04cf",
+    "createdAt": "2026-12-04T17:08:16.036Z",
+    "operation": "bind_visual_fields",
+    "description": "Auto-checkpoint before bind_visual_fields"
+  },
+  {
+    "id": "checkpoint-2026-12-04T17-08-15-969Z-52706d1c",
+    "createdAt": "2026-12-04T17:08:15.992Z",
+    "operation": "bind_visual_fields",
+    "description": "Auto-checkpoint before bind_visual_fields"
+  },
+  {
+    "id": "checkpoint-2026-12-04T17-08-15-937Z-e3b3c480",
+    "createdAt": "2026-12-04T17:08:15.952Z",
+    "operation": "bind_visual_fields",
+    "description": "Auto-checkpoint before bind_visual_fields"
+  },
+  {
+    "id": "checkpoint-2026-12-04T17-07-43-591Z-2ce8ee40",
+    "createdAt": "2026-12-04T17:07:43.607Z",
+    "operation": "bind_visual_fields",
+    "description": "Auto-checkpoint before bind_visual_fields"
+  },
+  {
+    "id": "checkpoint-2026-12-04T17-07-43-551Z-d26d624e",
+    "createdAt": "2026-12-04T17:07:43.566Z",
+    "operation": "bind_visual_fields",
+    "description": "Auto-checkpoint before bind_visual_fields"
+  },
+  {
+    "id": "checkpoint-2026-12-04T17-07-43-514Z-849ff11a",
+    "createdAt": "2026-12-04T17:07:43.531Z",
+    "operation": "bind_visual_fields",
+    "description": "Auto-checkpoint before bind_visual_fields"
+  },
+  {
+    "id": "checkpoint-2026-12-04T17-07-43-476Z-35f3449e",
+    "createdAt": "2026-12-04T17:07:43.491Z",
+    "operation": "bind_visual_fields",
+    "description": "Auto-checkpoint before bind_visual_fields"
+  },
+  {
+    "id": "checkpoint-2026-12-04T17-07-43-439Z-61ff8e67",
+    "createdAt": "2026-12-04T17:07:43.456Z",
+    "operation": "bind_visual_fields",
+    "description": "Auto-checkpoint before bind_visual_fields"
+  },
+  {
+    "id": "checkpoint-2026-12-04T17-07-43-401Z-70b237e3",
+    "createdAt": "2026-12-04T17:07:43.416Z",
+    "operation": "bind_visual_fields",
+    "description": "Auto-checkpoint before bind_visual_fields"
+  },
+  {
+    "id": "checkpoint-2026-12-04T17-07-43-365Z-0e99a036",
+    "createdAt": "2026-12-04T17:07:43.381Z",
+    "operation": "bind_visual_fields",
+    "description": "Auto-checkpoint before bind_visual_fields"
+  },
+  {
+    "id": "checkpoint-2026-12-04T17-07-43-324Z-4cb30753",
+    "createdAt": "2026-12-04T17:07:43.342Z",
+    "operation": "bind_visual_fields",
+    "description": "Auto-checkpoint before bind_visual_fields"
+  },
+  {
+    "id": "checkpoint-2026-12-04T17-07-43-279Z-7767c98a",
+    "createdAt": "2026-12-04T17:07:43.299Z",
+    "operation": "bind_visual_fields",
+    "description": "Auto-checkpoint before bind_visual_fields"
+  },
+  {
+    "id": "checkpoint-2026-12-04T17-07-32-531Z-454148a4",
+    "createdAt": "2026-12-04T17:07:32.545Z",
+    "operation": "create_visual",
+    "description": "Auto-checkpoint before create_visual"
+  },
+  {
+    "id": "checkpoint-2026-12-04T17-07-32-497Z-218c656f",
+    "createdAt": "2026-12-04T17:07:32.510Z",
+    "operation": "create_visual",
+    "description": "Auto-checkpoint before create_visual"
+  },
+  {
+    "id": "checkpoint-2026-12-04T17-07-32-466Z-33a325cd",
+    "createdAt": "2026-12-04T17:07:32.478Z",
+    "operation": "create_visual",
+    "description": "Auto-checkpoint before create_visual"
+  },
+  {
+    "id": "checkpoint-2026-12-04T17-07-32-429Z-690b2423",
+    "createdAt": "2026-12-04T17:07:32.443Z",
+    "operation": "create_visual",
+    "description": "Auto-checkpoint before create_visual"
+  },
+  {
+    "id": "checkpoint-2026-12-04T17-07-32-384Z-54dadb39",
+    "createdAt": "2026-12-04T17:07:32.401Z",
+    "operation": "create_visual",
+    "description": "Auto-checkpoint before create_visual"
+  },
+  {
+    "id": "checkpoint-2026-12-04T17-07-32-349Z-84e4fe49",
+    "createdAt": "2026-12-04T17:07:32.363Z",
+    "operation": "create_textbox",
+    "description": "Auto-checkpoint before create_textbox"
+  },
+  {
+    "id": "checkpoint-2026-12-04T17-07-27-106Z-7080f07c",
+    "createdAt": "2026-12-04T17:07:27.115Z",
+    "operation": "create_visual",
+    "description": "Auto-checkpoint before create_visual"
+  },
+  {
+    "id": "checkpoint-2026-12-04T17-07-27-078Z-2c19cfa1",
+    "createdAt": "2026-12-04T17:07:27.086Z",
+    "operation": "create_visual",
+    "description": "Auto-checkpoint before create_visual"
+  },
+  {
+    "id": "checkpoint-2026-12-04T17-07-27-052Z-5797ac8d",
+    "createdAt": "2026-12-04T17:07:27.061Z",
+    "operation": "create_visual",
+    "description": "Auto-checkpoint before create_visual"
+  },
+  {
+    "id": "checkpoint-2026-12-04T17-07-27-010Z-3340a1b2",
+    "createdAt": "2026-12-04T17:07:27.020Z",
+    "operation": "create_visual",
+    "description": "Auto-checkpoint before create_visual"
+  },
+  {
+    "id": "checkpoint-2026-12-04T17-07-19-478Z-7bb278b1",
+    "createdAt": "2026-12-04T17:07:19.489Z",
+    "operation": "create_page",
+    "description": "Auto-checkpoint before create_page"
+  }
+]

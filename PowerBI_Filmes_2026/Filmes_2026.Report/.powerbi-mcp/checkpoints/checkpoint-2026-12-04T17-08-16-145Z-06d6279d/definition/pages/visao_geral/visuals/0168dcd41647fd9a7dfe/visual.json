@@ -1,0 +1,47 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "0168dcd41647fd9a7dfe",
+  "position": {
+    "x": 20,
+    "y": 12,
+    "z": 1000,
+    "width": 800,
+    "height": 46,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "drillFilterOtherVisuals": false,
+    "visualContainerObjects": {
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "''"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "paragraphs": [
+      {
+        "textRuns": [
+          {
+            "value": "Dashboard de Bilheteria 2026 — Filmes Mais Assistidos"
+          }
+        ]
+      }
+    ]
+  }
+}

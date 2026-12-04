@@ -1,0 +1,168 @@
+table Base_Filmes_2026
+	lineageTag: 11111111-2222-4333-8444-555555555500
+
+	measure Bilheteria_Mundial_Total = SUM('Base_Filmes_2026'[Bilheteria_Mundial_USD])
+		formatString: "$"#,0
+		lineageTag: 11111111-2222-4333-8444-555555555501
+
+	measure Bilheteria_EUA_Total = SUM('Base_Filmes_2026'[Bilheteria_EUA_USD])
+		formatString: "$"#,0
+		lineageTag: 11111111-2222-4333-8444-555555555502
+
+	measure Bilheteria_Internacional_Total = SUM('Base_Filmes_2026'[Bilheteria_Internacional_USD])
+		formatString: "$"#,0
+		lineageTag: 11111111-2222-4333-8444-555555555503
+
+	measure Media_Bilheteria_Mundial = AVERAGE('Base_Filmes_2026'[Bilheteria_Mundial_USD])
+		formatString: "$"#,0
+		lineageTag: 11111111-2222-4333-8444-555555555504
+
+	measure Participacao_Internacional_Pct = DIVIDE([Bilheteria_Internacional_Total], [Bilheteria_Mundial_Total], 0)
+		formatString: 0.0%
+		lineageTag: 11111111-2222-4333-8444-555555555505
+
+	measure Qtd_Filmes = COUNTROWS('Base_Filmes_2026')
+		formatString: #,0
+		lineageTag: 11111111-2222-4333-8444-555555555506
+
+	column Rank
+		dataType: int64
+		formatString: 0
+		lineageTag: 22222222-3333-4444-8555-666666666601
+		summarizeBy: none
+		sourceColumn: Rank
+
+		annotation SummarizationSetBy = Automatic
+
+	column Titulo_PT
+		dataType: string
+		lineageTag: 22222222-3333-4444-8555-666666666602
+		summarizeBy: none
+		sourceColumn: Titulo_PT
+
+		annotation SummarizationSetBy = Automatic
+
+	column Titulo_Original
+		dataType: string
+		lineageTag: 22222222-3333-4444-8555-666666666603
+		summarizeBy: none
+		sourceColumn: Titulo_Original
+
+		annotation SummarizationSetBy = Automatic
+
+	column Distribuidora
+		dataType: string
+		lineageTag: 22222222-3333-4444-8555-666666666604
+		summarizeBy: none
+		sourceColumn: Distribuidora
+
+		annotation SummarizationSetBy = Automatic
+
+	column Genero_Completo
+		dataType: string
+		lineageTag: 22222222-3333-4444-8555-666666666605
+		summarizeBy: none
+		sourceColumn: Genero_Completo
+
+		annotation SummarizationSetBy = Automatic
+
+	column Genero_Principal
+		dataType: string
+		lineageTag: 22222222-3333-4444-8555-666666666606
+		summarizeBy: none
+		sourceColumn: Genero_Principal
+
+		annotation SummarizationSetBy = Automatic
+
+	column Data_Lancamento
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 22222222-3333-4444-8555-666666666607
+		summarizeBy: none
+		sourceColumn: Data_Lancamento
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Bilheteria_Mundial_USD
+		dataType: double
+		formatString: "$"#,0
+		lineageTag: 22222222-3333-4444-8555-666666666608
+		summarizeBy: sum
+		sourceColumn: Bilheteria_Mundial_USD
+
+		annotation SummarizationSetBy = Automatic
+
+	column Bilheteria_EUA_USD
+		dataType: double
+		formatString: "$"#,0
+		lineageTag: 22222222-3333-4444-8555-666666666609
+		summarizeBy: sum
+		sourceColumn: Bilheteria_EUA_USD
+
+		annotation SummarizationSetBy = Automatic
+
+	column Bilheteria_Internacional_USD
+		dataType: double
+		formatString: "$"#,0
+		lineageTag: 22222222-3333-4444-8555-666666666610
+		summarizeBy: sum
+		sourceColumn: Bilheteria_Internacional_USD
+
+		annotation SummarizationSetBy = Automatic
+
+	column Pct_EUA
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 22222222-3333-4444-8555-666666666611
+		summarizeBy: average
+		sourceColumn: Pct_EUA
+
+		annotation SummarizationSetBy = Automatic
+
+	column Pct_Internacional
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 22222222-3333-4444-8555-666666666612
+		summarizeBy: average
+		sourceColumn: Pct_Internacional
+
+		annotation SummarizationSetBy = Automatic
+
+	column Trimestre_Lancamento
+		dataType: string
+		lineageTag: 22222222-3333-4444-8555-666666666613
+		summarizeBy: none
+		sourceColumn: Trimestre_Lancamento
+
+		annotation SummarizationSetBy = Automatic
+
+	column Status_Bilhao
+		dataType: string
+		lineageTag: 22222222-3333-4444-8555-666666666614
+		summarizeBy: none
+		sourceColumn: Status_Bilhao
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Base_Filmes_2026 = m
+		mode: import
+		source =
+				let
+				    Fonte = Excel.Workbook(File.Contents("D:\MARIANE\Trabalho para entrega\filmes_2026_enriquecido.xlsx"), null, true),
+				    Base_Filmes_2026_Sheet = Fonte{[Item="Base_Filmes_2026",Kind="Sheet"]}[Data],
+				    #"Cabeçalhos Promovidos" = Table.PromoteHeaders(Base_Filmes_2026_Sheet, [PromoteAllScalars=true]),
+				    #"Linhas Filtradas" = Table.SelectRows(#"Cabeçalhos Promovidos", each ([Rank] <> "TOTAL") and ([#"Título (PT)"] <> null)),
+				    #"Colunas Renomeadas" = Table.RenameColumns(#"Linhas Filtradas",{{"Título (PT)", "Titulo_PT"}, {"Título Original", "Titulo_Original"}, {"Gênero Completo", "Genero_Completo"}, {"Gênero Principal", "Genero_Principal"}, {"Data Lançamento", "Data_Lancamento"}, {"Bilheteria Mundial (USD)", "Bilheteria_Mundial_USD"}, {"Bilheteria EUA (USD)", "Bilheteria_EUA_USD"}, {"Bilheteria Internacional (USD)", "Bilheteria_Internacional_USD"}}),
+				    #"Colunas Removidas" = Table.RemoveColumns(#"Colunas Renomeadas",{"% EUA", "% Internacional"}),
+				    #"Tipo Alterado" = Table.TransformColumnTypes(#"Colunas Removidas",{{"Rank", Int64.Type}, {"Titulo_PT", type text}, {"Titulo_Original", type text}, {"Distribuidora", type text}, {"Genero_Completo", type text}, {"Genero_Principal", type text}, {"Data_Lancamento", type date}, {"Bilheteria_Mundial_USD", type number}, {"Bilheteria_EUA_USD", type number}, {"Bilheteria_Internacional_USD", type number}, {"Trimestre_Lancamento", type text}, {"Status_Bilhao", type text}}),
+				    #"Pct EUA Adicionado" = Table.AddColumn(#"Tipo Alterado", "Pct_EUA", each [Bilheteria_EUA_USD] / [Bilheteria_Mundial_USD], Percentage.Type),
+				    #"Pct Intl Adicionado" = Table.AddColumn(#"Pct EUA Adicionado", "Pct_Internacional", each [Bilheteria_Internacional_USD] / [Bilheteria_Mundial_USD], Percentage.Type)
+				in
+				    #"Pct Intl Adicionado"
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,210 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "94daa7c6c60778d8cd21",
+  "position": {
+    "x": 280,
+    "y": 450,
+    "z": 1000,
+    "width": 980,
+    "height": 250,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Base_Filmes_2026"
+                    }
+                  },
+                  "Property": "Rank"
+                }
+              },
+              "queryRef": "Base_Filmes_2026.Rank",
+              "nativeQueryRef": "Rank",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Base_Filmes_2026"
+                    }
+                  },
+                  "Property": "Titulo_PT"
+                }
+              },
+              "queryRef": "Base_Filmes_2026.Titulo_PT",
+              "nativeQueryRef": "Titulo_PT"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Base_Filmes_2026"
+                    }
+                  },
+                  "Property": "Distribuidora"
+                }
+              },
+              "queryRef": "Base_Filmes_2026.Distribuidora",
+              "nativeQueryRef": "Distribuidora"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Base_Filmes_2026"
+                    }
+                  },
+                  "Property": "Genero_Principal"
+                }
+              },
+              "queryRef": "Base_Filmes_2026.Genero_Principal",
+              "nativeQueryRef": "Genero_Principal"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Base_Filmes_2026"
+                    }
+                  },
+                  "Property": "Trimestre_Lancamento"
+                }
+              },
+              "queryRef": "Base_Filmes_2026.Trimestre_Lancamento",
+              "nativeQueryRef": "Trimestre_Lancamento"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Base_Filmes_2026"
+                    }
+                  },
+                  "Property": "Status_Bilhao"
+                }
+              },
+              "queryRef": "Base_Filmes_2026.Status_Bilhao",
+              "nativeQueryRef": "Status_Bilhao"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Base_Filmes_2026"
+                    }
+                  },
+                  "Property": "Bilheteria_EUA_USD"
+                }
+              },
+              "queryRef": "Base_Filmes_2026.Bilheteria_EUA_USD",
+              "nativeQueryRef": "Bilheteria_EUA_USD"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Base_Filmes_2026"
+                    }
+                  },
+                  "Property": "Bilheteria_Internacional_USD"
+                }
+              },
+              "queryRef": "Base_Filmes_2026.Bilheteria_Internacional_USD",
+              "nativeQueryRef": "Bilheteria_Internacional_USD"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Base_Filmes_2026"
+                    }
+                  },
+                  "Property": "Bilheteria_Mundial_USD"
+                }
+              },
+              "queryRef": "Base_Filmes_2026.Bilheteria_Mundial_USD",
+              "nativeQueryRef": "Bilheteria_Mundial_USD"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Base_Filmes_2026"
+                  }
+                },
+                "Property": "Rank"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Detalhamento dos Filmes (2026)'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "''"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

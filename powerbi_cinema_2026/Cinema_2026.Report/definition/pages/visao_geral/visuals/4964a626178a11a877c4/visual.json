@@ -1,0 +1,297 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.11.0/schema.json",
+  "name": "4964a626178a11a877c4",
+  "position": {
+    "x": 552,
+    "y": 444,
+    "z": 5000,
+    "height": 260,
+    "width": 712,
+    "tabOrder": 5000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Base_Filmes_2026"
+                    }
+                  },
+                  "Property": "Rank"
+                }
+              },
+              "queryRef": "Base_Filmes_2026.Rank",
+              "nativeQueryRef": "Rank",
+              "active": true,
+              "displayName": "Rank"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Base_Filmes_2026"
+                    }
+                  },
+                  "Property": "Titulo_PT"
+                }
+              },
+              "queryRef": "Base_Filmes_2026.Titulo_PT",
+              "nativeQueryRef": "Titulo_PT",
+              "active": true,
+              "displayName": "Filme"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Base_Filmes_2026"
+                    }
+                  },
+                  "Property": "Genero_Principal"
+                }
+              },
+              "queryRef": "Base_Filmes_2026.Genero_Principal",
+              "nativeQueryRef": "Genero_Principal",
+              "active": true,
+              "displayName": "Gênero"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Base_Filmes_2026"
+                    }
+                  },
+                  "Property": "Faixa_Bilheteria"
+                }
+              },
+              "queryRef": "Base_Filmes_2026.Faixa_Bilheteria",
+              "nativeQueryRef": "Faixa_Bilheteria",
+              "active": true,
+              "displayName": "Faixa"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Base_Filmes_2026"
+                    }
+                  },
+                  "Property": "Trimestre"
+                }
+              },
+              "queryRef": "Base_Filmes_2026.Trimestre",
+              "nativeQueryRef": "Trimestre",
+              "active": true,
+              "displayName": "Trim."
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Base_Filmes_2026"
+                    }
+                  },
+                  "Property": "Bilheteria_Mundial"
+                }
+              },
+              "queryRef": "Base_Filmes_2026.Bilheteria_Mundial",
+              "nativeQueryRef": "Bilheteria_Mundial",
+              "active": true,
+              "displayName": "Bilheteria Mundial"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Base_Filmes_2026"
+                    }
+                  },
+                  "Property": "Share_Internacional_Pct"
+                }
+              },
+              "queryRef": "Base_Filmes_2026.Share_Internacional_Pct",
+              "nativeQueryRef": "Share_Internacional_Pct",
+              "active": true,
+              "displayName": "% Intl."
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Base_Filmes_2026"
+                  }
+                },
+                "Property": "Rank"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Detalhamento dos Filmes (2026)'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "''"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "8f9cfd4172dc2a652c17",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Base_Filmes_2026"
+              }
+            },
+            "Property": "Rank"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "33c2a5c6758079c5b772",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Base_Filmes_2026"
+              }
+            },
+            "Property": "Titulo_PT"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "1aed6f1d9c0ed981f472",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Base_Filmes_2026"
+              }
+            },
+            "Property": "Genero_Principal"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "d4e657337375797c2649",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Base_Filmes_2026"
+              }
+            },
+            "Property": "Faixa_Bilheteria"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "26fbb0e4384bf56a1de9",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Base_Filmes_2026"
+              }
+            },
+            "Property": "Trimestre"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "f1b5397c97700232e6d2",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Base_Filmes_2026"
+              }
+            },
+            "Property": "Bilheteria_Mundial"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "deac5827469d3ed1ba9e",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Base_Filmes_2026"
+              }
+            },
+            "Property": "Share_Internacional_Pct"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

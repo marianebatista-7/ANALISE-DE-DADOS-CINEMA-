@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Filmes_2026"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "9f8e7d6c-5b4a-4321-8765-43210fedcba9"
+  }
+}
